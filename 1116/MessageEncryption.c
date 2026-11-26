@@ -2,6 +2,7 @@
 #include <stdio.h>
 
 void encrypt(char cipher[], int shift);
+//void encrypt(char* cipher, int shift); // 매개변수를 포인터로 선언
 
 int main()
 {
@@ -29,3 +30,17 @@ void encrypt(char cipher[], int shift)
 		i++;
 	}
 }
+
+//void encrypt(char* cipher, int shift)
+//{
+//	while (*cipher != '\0') // 포인터가 가리키는 문자가 '\0'이 아닌 동안 반복
+//	{
+//		if (*cipher >= 'a' && *cipher <= 'z') // 포인터가 가리키는 값 확인
+//		{
+//			*cipher += shift;
+//			if (*cipher > 'z')
+//				*cipher -= 26;
+//		}
+//		cipher++; // 포인터 자체를 다음 문자(1바이트 뒤) 주소로 이동
+//	}
+//}
